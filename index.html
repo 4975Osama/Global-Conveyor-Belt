@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Conveyor Belt Monitoring</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <!-- LOGO AND TITLE -->
+    <header>
+        <div id="top-div">
+            <div id="ndma-logo">
+                <img src="markericons/ndma.png" alt="NDMA Icon">
+            </div>
+            <div id="hello-text">Global Climate Drivers</div>
+        </div>
+    </header>
+
+    <img id="background" src="markericons/123.gif" alt="Background" />
+
+    <!-- Menu -->
+    <div class="menu" id="menuPane">
+        <button id="menuButton" aria-label="Toggle Menu">☰</button>
+        <div class="tab" id="soil_moisture" onclick="openTab(0)">Global Thermohaline Circulation</div>
+        <div class="tab" id="polar_vertex" onclick="openTab(1)">Polar Vortex</div>
+        <div class="tab" id="qbo_osci" onclick="openTab(2)">Quasi-Biennial Oscillation</div>
+        <div class="tab" id="surface_water" onclick="openTab(3)">Antarctic Circumpolar Currents</div>
+        <div class="tab" id="atlantic_drift" onclick="openTab(4)">North Atlantic Drift</div>
+        <div class="tab" id="salinity_index" onclick="openTab(5)">Parameters Affecting Global Conveyor Belt</div>
+        <div class="tab" id="chlcontent" onclick="openTab(6)">Arctic Sea Ice</div>
+        <div class="tab" id="media_reports" onclick="openTab(7)">Media Reports</div>
+    </div>
+
+    <!-- Content Sections -->
+    <div class="content-wrapper">
+        <!-- Global Thermohaline Circulation -->
+        <div id="soil_div" class="tab-div">
+            <div class="section-title">Global Thermohaline Circulation</div>
+
+            <div class="video-grid">
+                <div class="video-container">
+                    <div class="video-label">Paleoclimatic AMOC Variation</div>
+                    <video id="video11">
+                        <source src="markericons/merge_enso.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn"
+                        onclick="enlargeVideo('video11', 'Paleoclimatic AMOC Variation')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Global Circulation</div>
+                    <video id="video12">
+                        <source src="markericons/Global Thermohaline Circulation - Made with Clipchamp (2).mp4"
+                            type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video12', 'Global Circulation')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Impact of AMOC Collapse</div>
+                    <video id="video2">
+                        <source src="markericons/IOD_2025.mp4" type="video/mp4">
+                        <source src="markericons/ANB2.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video2', 'Impact of AMOC Collapse')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">North Atlantic Blob</div>
+                    <video id="video13">
+                        <source src="markericons/North Atlantic Blob.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video13', 'North Atlantic Blob')">⛶</button>
+                </div>
+
+                <!-- <div class="video-container">
+                    <div class="video-label">Climate Impact</div>
+                    <video id="video14">
+                        <source src="markericons/Impact.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video14', 'Climate Impact')">⛶</button>
+                </div> -->
+            </div>
+
+            <div class="info-banner">
+                <strong>Large-Scale Climate Drivers and Their Influence on South Asia (Oct–Dec 2025)</strong>
+                <div class="scrolling-text">
+                    ENSO: Global forecasts indicate a shift toward a weak La Niña by Oct–Dec 2025, likely bringing
+                    slightly wetter late-autumn and early-winter conditions to northern and eastern South Asia.
+                    IOD: An early negative IOD may dry out western South Asia, including southwest Pakistan, while
+                    eastern Pakistan could still benefit from La Niña-driven rains.
+                    Siberian High: Weak now but strengthening by late November, it will bring sharp cooling and heighten
+                    cold wave risks across South Asia.
+                    NAO: A weak negative NAO phase may enhance western disturbance activity via the Azores High,
+                    increasing November–December rainfall and snowfall over the HKH region.
+                    Subtropical Jetstream (STJS): Dominant zonal flows may weaken WDs and cause dry spells, while
+                    projected meridional flow episodes could strengthen them.
+                    Northern Hemisphere Snow Cover: Expanding snow cover will strengthen the Siberian High, weaken WDs,
+                    and drive cold northerlies into Pakistan by late November–December.
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Polar Vortex -->
+        <div id="polar_div" class="tab-div">
+            <div class="section-title">Polar Vortex</div>
+
+            <div class="video-grid">
+                <div class="video-container">
+                    <div class="video-label">Atmospheric Circulation</div>
+                    <video id="video8">
+                        <source src="markericons/Atmospheric Circulation.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video8', 'Atmospheric Circulation')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Polar Jet Stream</div>
+                    <video id="video7">
+                        <source src="markericons/Polar Jet Streams.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video7', 'Polar Jet Stream')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Polar Vortex Formation</div>
+                    <video id="video9">
+                        <source src="markericons/Polar Vortex Formation.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video9', 'Polar Vortex Formation')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Polar Vortex</div>
+                    <video id="video10">
+                        <source src="markericons/Polar Vortex.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video10', 'Polar Vortex')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Polar Vortex:</strong>
+                <div class="scrolling-text">
+                    Winter in the northern hemisphere sees the polar vortex expanding, pushing cold air southward
+                    through the jet stream. A strong polar vortex keeps colder air confined to the Arctic Circle.
+                </div>
+            </div>
+        </div>
+
+        <!-- Quasi-Biennial Oscillation -->
+        <div id="qbo_div" class="tab-div">
+            <div class="section-title">Quasi-Biennial Oscillation</div>
+
+            <div class="video-grid">
+                <div class="video-container">
+                    <div class="video-label">Easterly Phase</div>
+                    <video id="video21">
+                        <source src="markericons/Easterly Phase.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video21', 'Easterly Phase')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Westerly Phase</div>
+                    <video id="video24">
+                        <source src="markericons/Westerly Phase.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video24', 'Westerly Phase')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Stratospheric Windspeed</div>
+                    <video id="video25">
+                        <source src="markericons/Stratospheric Monthly Mean Zonal Windspeed.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video25', 'Stratospheric Windspeed')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Quasi-Biennial Oscillation:</strong>
+                <div class="scrolling-text">
+                    The QBO is a stratospheric phenomenon that strongly impacts global weather on Earth's surface. It
+                    follows a 2-3 year cycle, featuring alternating descending regimes of easterly and westerly zonal
+                    winds.
+                </div>
+            </div>
+        </div>
+
+        <!-- Antarctic Circumpolar Currents -->
+        <div id="antarctic_div" class="tab-div">
+            <div class="section-title">Antarctic Circumpolar Currents</div>
+
+            <div class="video-grid">
+                <div class="video-container video-large">
+                    <video id="video20">
+                        <source src="markericons/Antarntic Circumpolar.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn"
+                        onclick="enlargeVideo('video20', 'Antarctic Circumpolar Currents')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Antarctic Circumpolar Current:</strong>
+                <div class="scrolling-text">
+                    The only current in the global ocean to close upon itself in a circumpolar loop. It separates cold
+                    water in the south from warmer subtropical water, links the Atlantic, Pacific and Indian Oceans, and
+                    regulates Southern Ocean temperatures.
+                </div>
+            </div>
+        </div>
+
+        <!-- North Atlantic Drift -->
+        <div id="atlantic_div" class="tab-div">
+            <div class="section-title">Gulf Stream</div>
+
+            <div class="video-grid">
+                <div class="video-container video-large">
+                    <video id="video23">
+                        <source src="markericons/Gulf Stream.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video23', 'Gulf Stream')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Gulf Stream:</strong>
+                <div class="scrolling-text">
+                    The Atlantic coast faces rising sea levels, threatening coastal cities. Climate changes would occur
+                    rapidly, with the southern hemisphere warming and Europe cooling drastically.
+                </div>
+            </div>
+        </div>
+
+        <!-- Parameters Affecting -->
+        <div id="surfacewater_div" class="tab-div">
+            <div class="section-title">Parameters Affecting Global Conveyor Belt</div>
+
+            <div class="video-grid">
+                <div class="video-container">
+                    <div class="video-label">Sea Surface Temperature</div>
+                    <video id="video22">
+                        <source src="markericons/SST.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video22', 'Sea Surface Temperature')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Sea Surface Density</div>
+                    <video id="video3">
+                        <source src="markericons/SSD.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video3', 'Sea Surface Density')">⛶</button>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-label">Salinity</div>
+                    <video id="video33">
+                        <source src="markericons/salt.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video33', 'Salinity')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Key Parameters:</strong>
+                <div class="scrolling-text">
+                    Temperature, salinity, and density drive the global conveyor belt. Cold water is denser than warm
+                    water, and high salinity creates denser water than low salinity, dictating ocean circulation
+                    patterns.
+                </div>
+            </div>
+        </div>
+
+        <!-- Arctic Sea Ice -->
+        <div id="arctic_div" class="tab-div">
+            <div class="section-title">Arctic Sea Ice</div>
+
+            <div class="video-grid1">
+                <div class="video-container1">
+                    <div class="video-label">Arctic Ice Extent 2024</div>
+                    <video id="video4">
+                        <source src="markericons/FINAL-ARCTIC ICE.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video4', 'Arctic Ice Extent 2024')">⛶</button>
+                </div>
+
+                <div class="video-container1">
+                    <div class="video-label">Annual Minimum Area</div>
+                    <video id="video5">
+                        <source src="markericons/arct.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video5', 'Annual Minimum Area')">⛶</button>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <strong>Arctic Sea Ice:</strong>
+                <div class="scrolling-text">
+                    September Arctic sea ice is diminishing at 12.2% per decade. If this trend continues, the Arctic
+                    will be largely ice-free during most of September by 2050.
+                </div>
+            </div>
+        </div>
+
+        <!-- Media Reports -->
+        <div id="media_div" class="tab-div">
+            <div class="section-title">Media Reports</div>
+
+            <div class="video-grid">
+                <div class="video-container video-large">
+                    <video id="video6">
+                        <source src="markericons/media.mp4" type="video/mp4">
+                    </video>
+                    <button class="enlarge-btn" onclick="enlargeVideo('video6', 'Media Reports')">⛶</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal for Enlarged View -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <div class="modal-title" id="modalTitle">Video Title</div>
+            <button class="close-modal" onclick="closeModal()">✕</button>
+            <video id="modalVideo" controls>
+                <source id="modalVideoSource" src="" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
